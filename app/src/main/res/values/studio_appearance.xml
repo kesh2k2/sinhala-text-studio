@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="studio_launch_background">#f8fafc</color>
+    <bool name="studio_light_bars">true</bool>
+</resources>

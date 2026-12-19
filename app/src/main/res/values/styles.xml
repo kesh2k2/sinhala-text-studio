@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+
+    <style name="AppTheme.NoActionBar" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/studio_launch_background</item>
+        <item name="android:statusBarColor">@color/studio_launch_background</item>
+        <item name="android:navigationBarColor">@color/studio_launch_background</item>
+        <item name="android:windowLightStatusBar">@bool/studio_light_bars</item>
+        <item name="android:windowLightNavigationBar">@bool/studio_light_bars</item>
+    </style>
+
+
+    <style name="AppTheme.NoActionBarLaunch" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/studio_launch_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/studio_launch_empty</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/studio_launch_empty</item>
+        <item name="android:windowSplashScreenBackground">@color/studio_launch_background</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowBackground">@color/studio_launch_background</item>
+        <item name="postSplashScreenTheme">@style/AppTheme.NoActionBar</item>
+        <item name="android:statusBarColor">@color/studio_launch_background</item>
+        <item name="android:navigationBarColor">@color/studio_launch_background</item>
+        <item name="android:windowLightStatusBar">@bool/studio_light_bars</item>
+        <item name="android:windowLightNavigationBar">@bool/studio_light_bars</item>
+    </style>
+    <style name="AppTheme.NoActionBarLaunch.Light" parent="AppTheme.NoActionBarLaunch">
+        <item name="windowSplashScreenBackground">#f8fafc</item>
+        <item name="android:windowSplashScreenBackground">#f8fafc</item>
+        <item name="android:statusBarColor">#f8fafc</item>
+        <item name="android:navigationBarColor">#f8fafc</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="AppTheme.NoActionBarLaunch.Dark" parent="AppTheme.NoActionBarLaunch">
+        <item name="windowSplashScreenBackground">#0b1018</item>
+        <item name="android:windowSplashScreenBackground">#0b1018</item>
+        <item name="android:statusBarColor">#0b1018</item>
+        <item name="android:navigationBarColor">#0b1018</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>
